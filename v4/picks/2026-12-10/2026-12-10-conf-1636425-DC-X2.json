@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-10-conf-1636425-DC-X2",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "FC Iberia 1999 v FK Crvena Zvezda",
+ "fixture_id": 1636425,
+ "league": "UEFA Conference League",
+ "kickoff_utc": "2026-12-10T17:45:00+00:00",
+ "market": "DC",
+ "selection": "X2",
+ "selection_label": "FK Crvena Zvezda or draw (X2)",
+ "odds": 1.12,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
