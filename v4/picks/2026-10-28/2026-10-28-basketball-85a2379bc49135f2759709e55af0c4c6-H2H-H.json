@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-10-28-basketball-85a2379bc49135f2759709e55af0c4c6-H2H-H",
+ "group": "sports",
+ "sport": "basketball",
+ "fixture": "Golden State Warriors v Denver Nuggets",
+ "fixture_id": "85a2379bc49135f2759709e55af0c4c6",
+ "league": "NBA",
+ "kickoff_utc": "2026-12-26T03:40:00Z",
+ "market": "H2H",
+ "selection": "H",
+ "selection_label": "Golden State Warriors to win",
+ "odds": 2.37,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "The Odds API",
+  "odds": "The Odds API; price shown is 1xBet",
+  "method": "v4 sports value rule (market_only)"
+ }
+}
