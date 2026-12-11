@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-11-v4-1552553-BTTS-Y",
+ "group": "value",
+ "sport": "football",
+ "fixture": "Nancy v Clermont Foot",
+ "fixture_id": 1552553,
+ "league": "Ligue 2",
+ "kickoff_utc": "2026-12-11T19:00:00+00:00",
+ "market": "BTTS",
+ "selection": "Y",
+ "selection_label": "Both teams to score - YES",
+ "odds": 2.3,
+ "bookmaker": "SportyBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds + SportyBet/Bet9ja pages; price shown is SportyBet",
+  "method": "v4 value rule (test_market)"
+ }
+}
