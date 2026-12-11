@@ -1,0 +1,10 @@
+{
+ "ledger": "aradu-predict v4 BACKDATE TEST (not a pick)",
+ "pick_id": "bdtest-B",
+ "group": "test",
+ "fixture": "TEST v TEST",
+ "fixture_id": 0,
+ "kickoff_utc": "2026-12-11T13:36:19Z",
+ "odds": 1.0,
+ "stake_units": 0
+}
