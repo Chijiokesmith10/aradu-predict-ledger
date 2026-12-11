@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-11-v4-1552553-OU_2_5-O",
+ "group": "value",
+ "sport": "football",
+ "fixture": "Nancy v Clermont Foot",
+ "fixture_id": 1552553,
+ "league": "Ligue 2",
+ "kickoff_utc": "2026-12-11T19:00:00+00:00",
+ "market": "OU_2_5",
+ "selection": "O",
+ "selection_label": "Over 2.5 goals",
+ "odds": 2.2,
+ "bookmaker": "SportyBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds + SportyBet/Bet9ja pages; price shown is SportyBet",
+  "method": "v4 value rule (model+market)"
+ }
+}
