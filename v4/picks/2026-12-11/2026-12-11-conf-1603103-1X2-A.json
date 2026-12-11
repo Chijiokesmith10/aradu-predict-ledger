@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-11-conf-1603103-1X2-A",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "Al Kholood v Al-Hilal Saudi FC",
+ "fixture_id": 1603103,
+ "league": "Saudi Pro League",
+ "kickoff_utc": "2026-12-11T14:50:00+00:00",
+ "market": "1X2",
+ "selection": "A",
+ "selection_label": "Al-Hilal Saudi FC to win",
+ "odds": 1.15,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
