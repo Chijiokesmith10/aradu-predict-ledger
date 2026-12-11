@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-11-conf-1551918-DC-1X",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "De Graafschap v Dordrecht",
+ "fixture_id": 1551918,
+ "league": "Eerste Divisie",
+ "kickoff_utc": "2026-12-11T19:00:00+00:00",
+ "market": "DC",
+ "selection": "1X",
+ "selection_label": "De Graafschap or draw (1X)",
+ "odds": 1.15,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
