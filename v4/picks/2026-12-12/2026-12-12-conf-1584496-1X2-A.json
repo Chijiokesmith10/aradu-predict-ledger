@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-12-conf-1584496-1X2-A",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "Eyüpspor v Galatasaray",
+ "fixture_id": 1584496,
+ "league": "Super Lig",
+ "kickoff_utc": "2026-12-12T16:00:00+00:00",
+ "market": "1X2",
+ "selection": "A",
+ "selection_label": "Galatasaray to win",
+ "odds": 1.13,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
