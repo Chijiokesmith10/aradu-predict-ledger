@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-12-conf-1563329-DC-X2",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "Preston v Middlesbrough",
+ "fixture_id": 1563329,
+ "league": "Championship",
+ "kickoff_utc": "2026-12-12T12:30:00+00:00",
+ "market": "DC",
+ "selection": "X2",
+ "selection_label": "Middlesbrough or draw (X2)",
+ "odds": 1.1,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
