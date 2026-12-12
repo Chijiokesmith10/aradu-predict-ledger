@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-12-conf-1556915-DC-1X",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "Raith Rovers v Morton",
+ "fixture_id": 1556915,
+ "league": "Scottish Championship",
+ "kickoff_utc": "2026-12-12T15:00:00+00:00",
+ "market": "DC",
+ "selection": "1X",
+ "selection_label": "Raith Rovers or draw (1X)",
+ "odds": 1.05,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
