@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-12-conf-1552555-DC-X2",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "PAU v Saint Etienne",
+ "fixture_id": 1552555,
+ "league": "Ligue 2",
+ "kickoff_utc": "2026-12-12T13:00:00+00:00",
+ "market": "DC",
+ "selection": "X2",
+ "selection_label": "Saint Etienne or draw (X2)",
+ "odds": 1.17,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
