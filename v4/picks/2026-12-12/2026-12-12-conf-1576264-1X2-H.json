@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-12-conf-1576264-1X2-H",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "Hertha BSC v SV Darmstadt 98",
+ "fixture_id": 1576264,
+ "league": "2. Bundesliga",
+ "kickoff_utc": "2026-12-12T12:00:00+00:00",
+ "market": "1X2",
+ "selection": "H",
+ "selection_label": "Hertha BSC to win",
+ "odds": 1.31,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
