@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-13-conf-1601653-DC-1X",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "Avellino v Empoli",
+ "fixture_id": 1601653,
+ "league": "Serie B",
+ "kickoff_utc": "2026-12-13T16:15:00+00:00",
+ "market": "DC",
+ "selection": "1X",
+ "selection_label": "Avellino or draw (1X)",
+ "odds": 1.16,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
