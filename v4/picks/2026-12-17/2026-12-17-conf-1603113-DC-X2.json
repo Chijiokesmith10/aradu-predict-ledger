@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-17-conf-1603113-DC-X2",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "Al Riyadh v Al-Ittihad FC",
+ "fixture_id": 1603113,
+ "league": "Saudi Pro League",
+ "kickoff_utc": "2026-12-17T14:45:00+00:00",
+ "market": "DC",
+ "selection": "X2",
+ "selection_label": "Al-Ittihad FC or draw (X2)",
+ "odds": 1.11,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
