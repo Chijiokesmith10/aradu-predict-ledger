@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-17-conf-1654375-DC-X2",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "Granada CF v Athletic Club",
+ "fixture_id": 1654375,
+ "league": "Copa del Rey",
+ "kickoff_utc": "2026-12-17T20:00:00+00:00",
+ "market": "DC",
+ "selection": "X2",
+ "selection_label": "Athletic Club or draw (X2)",
+ "odds": 1.21,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
