@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-17-conf-1648238-1X2-A",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "Fleetwood Town v Everton",
+ "fixture_id": 1648238,
+ "league": "EFL Cup",
+ "kickoff_utc": "2026-12-17T20:00:00+00:00",
+ "market": "1X2",
+ "selection": "A",
+ "selection_label": "Everton to win",
+ "odds": 1.3,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
