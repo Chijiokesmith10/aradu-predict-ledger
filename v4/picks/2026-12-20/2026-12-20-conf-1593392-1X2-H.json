@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-20-conf-1593392-1X2-H",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "Panathinaikos v Iraklis 1908",
+ "fixture_id": 1593392,
+ "league": "Greek Super League",
+ "kickoff_utc": "2026-12-20T15:30:00+00:00",
+ "market": "1X2",
+ "selection": "H",
+ "selection_label": "Panathinaikos to win",
+ "odds": 1.13,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
