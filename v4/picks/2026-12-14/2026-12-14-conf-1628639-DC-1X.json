@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-14-conf-1628639-DC-1X",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "Shooting Stars v Niger Tornadoes",
+ "fixture_id": 1628639,
+ "league": "NPFL",
+ "kickoff_utc": "2026-12-14T15:00:00+00:00",
+ "market": "DC",
+ "selection": "1X",
+ "selection_label": "Shooting Stars or draw (1X)",
+ "odds": 1.04,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
