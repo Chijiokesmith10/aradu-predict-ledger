@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-13-conf-1494835-OU_2_5-O",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "Viking v Ham-Kam",
+ "fixture_id": 1494835,
+ "league": "Eliteserien",
+ "kickoff_utc": "2026-12-13T16:00:00+00:00",
+ "market": "OU_2_5",
+ "selection": "O",
+ "selection_label": "Over 2.5 goals",
+ "odds": 1.23,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
