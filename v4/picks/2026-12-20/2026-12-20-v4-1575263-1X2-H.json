@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-20-v4-1575263-1X2-H",
+ "group": "value",
+ "sport": "football",
+ "fixture": "FC Schalke 04 v Borussia Mönchengladbach",
+ "fixture_id": 1575263,
+ "league": "Bundesliga",
+ "kickoff_utc": "2026-12-20T18:30:00+00:00",
+ "market": "1X2",
+ "selection": "H",
+ "selection_label": "FC Schalke 04 to win",
+ "odds": 2.41,
+ "bookmaker": "SportyBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds + SportyBet/Bet9ja pages; price shown is SportyBet",
+  "method": "v4 value rule (model+market)"
+ }
+}
