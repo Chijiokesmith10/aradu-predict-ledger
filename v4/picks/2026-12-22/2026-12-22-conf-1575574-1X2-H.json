@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-22-conf-1575574-1X2-H",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "SC Braga v Academico Viseu",
+ "fixture_id": 1575574,
+ "league": "Primeira Liga",
+ "kickoff_utc": "2026-12-22T18:45:00+00:00",
+ "market": "1X2",
+ "selection": "H",
+ "selection_label": "SC Braga to win",
+ "odds": 1.44,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
