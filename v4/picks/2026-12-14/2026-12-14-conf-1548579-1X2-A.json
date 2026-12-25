@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-14-conf-1548579-1X2-A",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "NK Lokomotiva Zagreb v Dinamo Zagreb",
+ "fixture_id": 1548579,
+ "league": "Croatian HNL",
+ "kickoff_utc": "2026-12-14T17:00:00+00:00",
+ "market": "1X2",
+ "selection": "A",
+ "selection_label": "Dinamo Zagreb to win",
+ "odds": 1.2,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
