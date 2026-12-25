@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-19-conf-1563922-1X2-H",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "York v Crawley Town",
+ "fixture_id": 1563922,
+ "league": "League Two",
+ "kickoff_utc": "2026-12-19T15:00:00+00:00",
+ "market": "1X2",
+ "selection": "H",
+ "selection_label": "York to win",
+ "odds": 1.4,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
