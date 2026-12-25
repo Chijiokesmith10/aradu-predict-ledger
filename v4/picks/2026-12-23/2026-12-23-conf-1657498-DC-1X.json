@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-23-conf-1657498-DC-1X",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "Renaissance Berkane v Widad Témara",
+ "fixture_id": 1657498,
+ "league": "Botola Pro",
+ "kickoff_utc": "2026-12-23T16:00:00+00:00",
+ "market": "DC",
+ "selection": "1X",
+ "selection_label": "Renaissance Berkane or draw (1X)",
+ "odds": 1.02,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
