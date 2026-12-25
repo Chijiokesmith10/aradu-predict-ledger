@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-16-conf-1600399-1X2-A",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "Richards Bay v Orlando Pirates",
+ "fixture_id": 1600399,
+ "league": "South African Premiership",
+ "kickoff_utc": "2026-12-16T13:30:00+00:00",
+ "market": "1X2",
+ "selection": "A",
+ "selection_label": "Orlando Pirates to win",
+ "odds": 1.39,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
