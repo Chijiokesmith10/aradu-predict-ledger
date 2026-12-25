@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-13-conf-1552256-OU_2_5-O",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "PSV Eindhoven v Telstar",
+ "fixture_id": 1552256,
+ "league": "Eredivisie",
+ "kickoff_utc": "2026-12-13T11:15:00+00:00",
+ "market": "OU_2_5",
+ "selection": "O",
+ "selection_label": "Over 2.5 goals",
+ "odds": 1.19,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
