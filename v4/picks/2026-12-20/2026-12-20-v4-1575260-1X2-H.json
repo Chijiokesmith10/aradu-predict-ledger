@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-20-v4-1575260-1X2-H",
+ "group": "value",
+ "sport": "football",
+ "fixture": "SC Freiburg v VfB Stuttgart",
+ "fixture_id": 1575260,
+ "league": "Bundesliga",
+ "kickoff_utc": "2026-12-20T14:30:00+00:00",
+ "market": "1X2",
+ "selection": "H",
+ "selection_label": "SC Freiburg to win",
+ "odds": 2.08,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds + SportyBet/Bet9ja pages; price shown is 1xBet",
+  "method": "v4 value rule (model+market)"
+ }
+}
