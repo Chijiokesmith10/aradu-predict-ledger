@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-15-conf-1654362-1X2-A",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "Zamora v Real Betis",
+ "fixture_id": 1654362,
+ "league": "Copa del Rey",
+ "kickoff_utc": "2026-12-15T18:00:00+00:00",
+ "market": "1X2",
+ "selection": "A",
+ "selection_label": "Real Betis to win",
+ "odds": 1.39,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
