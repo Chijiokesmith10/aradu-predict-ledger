@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-27-conf-1557528-DC-X2",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "Coventry v Chelsea",
+ "fixture_id": 1557528,
+ "league": "EPL",
+ "kickoff_utc": "2026-12-27T14:00:00+00:00",
+ "market": "DC",
+ "selection": "X2",
+ "selection_label": "Chelsea or draw (X2)",
+ "odds": 1.21,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
