@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-28-conf-1628652-DC-1X",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "Enyimba v Kwara United",
+ "fixture_id": 1628652,
+ "league": "NPFL",
+ "kickoff_utc": "2026-12-28T15:00:00+00:00",
+ "market": "DC",
+ "selection": "1X",
+ "selection_label": "Enyimba or draw (1X)",
+ "odds": 1.1,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
