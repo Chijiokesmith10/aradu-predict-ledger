@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-29-conf-1564487-DC-X2",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "AFC Wimbledon v Luton",
+ "fixture_id": 1564487,
+ "league": "League One",
+ "kickoff_utc": "2026-12-29T19:45:00+00:00",
+ "market": "DC",
+ "selection": "X2",
+ "selection_label": "Luton or draw (X2)",
+ "odds": 1.1,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
