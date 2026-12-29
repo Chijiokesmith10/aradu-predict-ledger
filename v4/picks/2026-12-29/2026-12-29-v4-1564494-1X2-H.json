@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-29-v4-1564494-1X2-H",
+ "group": "value",
+ "sport": "football",
+ "fixture": "Sheffield Wednesday v Mansfield Town",
+ "fixture_id": 1564494,
+ "league": "League One",
+ "kickoff_utc": "2026-12-29T19:45:00+00:00",
+ "market": "1X2",
+ "selection": "H",
+ "selection_label": "Sheffield Wednesday to win",
+ "odds": 2.35,
+ "bookmaker": "SportyBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds + SportyBet/Bet9ja pages; price shown is SportyBet",
+  "method": "v4 value rule (model+market)"
+ }
+}
