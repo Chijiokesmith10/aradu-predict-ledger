@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2026-12-30-conf-1557541-DC-X2",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "Fulham v Arsenal",
+ "fixture_id": 1557541,
+ "league": "EPL",
+ "kickoff_utc": "2026-12-30T19:30:00+00:00",
+ "market": "DC",
+ "selection": "X2",
+ "selection_label": "Arsenal or draw (X2)",
+ "odds": 1.14,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
