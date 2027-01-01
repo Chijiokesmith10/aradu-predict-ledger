@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2027-01-01-conf-1563955-DC-X2",
+ "group": "short_odds",
+ "sport": "football",
+ "fixture": "Rochdale v Chesterfield",
+ "fixture_id": 1563955,
+ "league": "League Two",
+ "kickoff_utc": "2027-01-01T15:00:00+00:00",
+ "market": "DC",
+ "selection": "X2",
+ "selection_label": "Chesterfield or draw (X2)",
+ "odds": 1.13,
+ "bookmaker": "1xBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds; price shown is 1xBet",
+  "method": "consensus fair probability (High-Confidence List rules, unchanged)"
+ }
+}
