@@ -1,0 +1,21 @@
+{
+ "ledger": "aradu-predict v4",
+ "pick_id": "2027-01-02-v4-1557553-1X2-H",
+ "group": "value",
+ "sport": "football",
+ "fixture": "Liverpool v Coventry",
+ "fixture_id": 1557553,
+ "league": "EPL",
+ "kickoff_utc": "2027-01-02T15:00:00+00:00",
+ "market": "1X2",
+ "selection": "H",
+ "selection_label": "Liverpool to win",
+ "odds": 1.26,
+ "bookmaker": "SportyBet",
+ "stake_units": 1,
+ "source": {
+  "fixtures": "API-Football",
+  "odds": "API-Football bookmaker odds + SportyBet/Bet9ja pages; price shown is SportyBet",
+  "method": "v4 value rule (model+market)"
+ }
+}
